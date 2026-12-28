@@ -2,8 +2,7 @@
 
 <p><strong>Bitget Wallet Skill is published <b>only</b> in this GitHub repos
 itory: <a href="https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill">GitHub - b
-itget-wallet-ai-lab/bitget-wallet-skill</a>. It is <b>not</b> distributed through any other channel, such as npm or plugin marketplaces. Any tool with the same or a similar n
-ame found elsewhere may be malicious. Please verify the source carefully.</strong></p>
+itget-wallet-ai-lab/bitget-wallet-skill</a>. It is <b>not</b> distributed through any other channel, such as npm or plugin marketplaces. Any tool with the same or a similar name found elsewhere may be malicious. Please verify the source carefully.</strong></p>
 
 # Bitget Wallet Skill
 
